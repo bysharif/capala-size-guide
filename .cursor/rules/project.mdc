@@ -1,0 +1,21 @@
+---
+description: Project conventions and guardrails for Cursor agents working in this repo
+alwaysApply: true
+---
+
+# Project Rules — capala-size-guide
+
+A standalone size-guide widget (embeddable in the capala Shopify storefront).
+
+## Workflow guardrails (always)
+- Never commit or push directly to `main` / production. Always create a new branch (`feat/…`, `fix/…`, `chore/…`) and open a PR.
+- When opening a PR, target the correct base branch. Never accidentally target `main` if the work belongs on a feature branch.
+- Match the existing code style, structure, and file/naming patterns. Read neighbouring files before writing new ones.
+- Keep changes minimal and scoped to the task. Don't add dependencies or frameworks without clear need.
+- Don't touch `.env`, secrets, or CI config unless explicitly asked.
+
+## Stack
+- Static front-end size-guide under `size-guide/`. Lightweight — keep it dependency-light and embeddable.
+
+## Notes
+- This widget can be embedded in a live storefront — treat as production. Open a PR rather than pushing to `main`.
